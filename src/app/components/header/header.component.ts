@@ -1,6 +1,7 @@
 import {Component, Input, OnDestroy, OnInit} from '@angular/core';
 import { BatteryStatus } from '@awesome-cordova-plugins/battery-status/ngx';
 import { Subscription } from 'rxjs';
+import { take } from 'rxjs/operators';
 
 @Component({
     selector: 'app-header',
@@ -17,14 +18,14 @@ export class HeaderComponent implements OnInit, OnDestroy{
     }
 
     ngOnInit(){
-        console.log('enter');
-        this.batterySubscription = this.battery.onChange().subscribe(data => {
-            this.batteryLevel = data.level;
-            this.batterySubscription.unsubscribe();
-        });
+        // Battery status is a Cordova plugin: it is only available on a device.
+        this.batterySubscription = this.battery.onChange().pipe(take(1)).subscribe(
+            data => this.batteryLevel = data.level,
+            () => this.batteryLevel = undefined
+        );
     }
 
     ngOnDestroy(){
-        console.log('test');
+        this.batterySubscription?.unsubscribe();
     }
 }

@@ -3,5 +3,6 @@ export class Art{
     name: string;
     picture: string;
     location: string;
-    date: Date;
+    /** Date the artwork was added, formatted DD-MM-YYYY. */
+    date: string;
 }

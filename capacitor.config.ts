@@ -2,7 +2,7 @@ import { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
     appId: 'fr.younesbessa.artspot',
-    appName: 'Art',
+    appName: 'ArtSpot',
     webDir: 'www',
     bundledWebRuntime: false,
     plugins: {

@@ -8,7 +8,7 @@
             {{ title }}
         </ion-title>
 
-        <ion-item slot="end" color="primary">
+        <ion-item slot="end" color="primary" *ngIf="batteryLevel !== undefined">
             {{ batteryLevel }}%
         </ion-item>
     </ion-toolbar>

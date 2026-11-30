@@ -17,6 +17,11 @@
         </ion-item>
         <app-error *ngIf="!picture.valid && picture.touched" message="Vous devez saisir une URL valide"></app-error>
 
+        <ion-item>
+            <ion-label position="floating">Localisation</ion-label>
+            <ion-input [(ngModel)]="art.location" name="location" maxlength="60"></ion-input>
+        </ion-item>
+
 
         <ion-button type="submit" size="large" [disabled]="!artForm.form.valid">Ajouter</ion-button>
     </form>

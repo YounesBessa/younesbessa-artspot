@@ -50,5 +50,13 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<true/>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>ArtSpot uses your location to pre-fill where an artwork was found.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>ArtSpot uses the camera to take pictures of artworks.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>ArtSpot can pick artwork pictures from your photo library.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>ArtSpot can save artwork pictures to your photo library.</string>
 </dict>
 </plist>

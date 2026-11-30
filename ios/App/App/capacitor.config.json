@@ -1,14 +1,11 @@
 {
 	"appId": "fr.younesbessa.artspot",
-	"appName": "Art",
+	"appName": "ArtSpot",
 	"webDir": "www",
 	"bundledWebRuntime": false,
 	"plugins": {
 		"SplashScreen": {
 			"launchShowDuration": 4000
 		}
-	},
-	"server": {
-		"url": "http://172.24.14.30:8100"
 	}
 }
