@@ -31,3 +31,10 @@ npm-debug.log*
 /platforms
 /plugins
 /www
+
+# Local env, dependencies and OS files
+.env.local
+.env.*.local
+.env
+.env.production
+.env.development
